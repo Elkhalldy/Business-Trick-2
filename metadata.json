@@ -1,0 +1,6 @@
+{
+  "name": "Business Trick — Management Business Solution",
+  "description": "منصة استشارية وتعليمية متكاملة لأدوات التحليل الاستراتيجي (SWOT, TOWS, SPACE Matrix)، محرك الموازنة والمؤشرات المالية، المستشار الذكي، وأكاديمية البيزنس بمنهجية أحمد الخالدي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
